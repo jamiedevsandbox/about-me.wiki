@@ -1,0 +1,1 @@
+This Git contains a consolidation of projects/knowledge that I have acquired over the last 15 years.
