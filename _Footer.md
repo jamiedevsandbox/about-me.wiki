@@ -1,5 +1,3 @@
-Jamie Sparks Git Development Sandbox
-
 This Git sandbox contains a comprehensive consolidation of projects/knowledge that I have acquired over the last 15 years.
 
 computers, programming and the internet > everything.
