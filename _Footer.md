@@ -1,4 +1,4 @@
-This Git sandbox contains a comprehensive consolidation of projects/knowledge that I have acquired over the last 15 years.
+This Git sandbox contains a comprehensive consolidation of projects/knowledge that I have acquired/accumulated over the last 15 years.
 
 computers, programming and the internet > everything.
 
