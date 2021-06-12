@@ -3,4 +3,4 @@ This Git sandbox contains a comprehensive consolidation of projects/knowledge th
 computers, programming and the internet > everything.
 
 
-Keywords: linux, real time, networking, assembly (x86), netsec, zero days, data structures, big O (performance/optimization space and time), CVE, shellcode, raw packets, packet injection, IPC, reverse engineering, hacking, entropy, cryptography, pharmacology, neural networks, augmented reality, decentralized p2p networks, full stack web development, artificial intelligence, virtualization (hypervisor), emulation, blockchain, IPTV and futuristic/creative/unique UI/UX.
+Keywords: linux, real time, networking, assembly (x86), netsec, zero days, root exploits, privilege escalation exploits, data structures, big O (performance/optimization space and time), CVE, shellcode, raw packets, packet injection, IPC, reverse engineering, hacking, entropy, cryptography, pharmacology, neural networks, augmented reality, decentralized p2p networks, full stack web development, artificial intelligence, virtualization (hypervisor), emulation, blockchain, IPTV and futuristic/creative/unique UI/UX.
