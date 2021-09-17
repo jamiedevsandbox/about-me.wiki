@@ -2,7 +2,7 @@ This Git sandbox contains a comprehensive consolidation of projects/knowledge th
 
 I am an aspiring entrepreneur/self employed/startup aficionado. 
 
-Nikola Tesla, Linus Torvalds, Tim Berners-Lee, Brian Kernighan, Dennis Ritchie, James Gosling, John Carmack, Gabe Newell, computers, programming and the internet (my passion/love/purpose) > everything.
+Nikola Tesla, Mathematicians, Linus Torvalds, Tim Berners-Lee, Brian Kernighan, Dennis Ritchie, James Gosling, John Carmack, Gabe Newell, Robert Herjavec, computers, programming and the internet (my passion/love/purpose) > everything.
 
 CLI > GUI
 
